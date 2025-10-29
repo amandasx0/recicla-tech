@@ -1,0 +1,704 @@
+@use './src/styles/variables' as *;
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    margin: 0 3rem;
+    @media (max-width: 768px) {
+        margin: 0 1.5rem;
+    }
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid $border-color;
+    padding: 1.5rem 0;
+
+    @media (max-width: 768px) {
+        flex-wrap: wrap;
+    }
+}
+
+.box-logo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    h3 {
+        font-family: $font-title;
+        font-weight: 700;
+        font-size: 1.9rem;
+        color: $secondary-color;
+    }
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+
+    @media (max-width: 768px) {
+        width: 100%;
+        justify-content: space-between;
+        margin-top: 1rem;
+    }
+
+    a {
+        text-decoration: none;
+        font-family: $font-title;
+        font-weight: 400;
+        font-size: 1rem;
+        color: $text-color-light;
+
+        @media (max-width: 768px) {
+            font-size: 0.75rem;
+        }
+
+
+        &:hover {
+            color: $color-hover;
+        }
+    }
+
+    button {
+        padding: 0.5rem 1.2rem;
+        border: none;
+        border-radius: 0.375rem;
+        background-color: $primary-color;
+        color: #FFFFFF;
+        font-family: $font-title;
+        font-weight: 400;
+        font-size: 1em;
+        cursor: pointer;
+
+        @media (max-width: 768px) {
+            font-size: 0.75rem;
+        }
+
+        &:hover {
+            background-color: $color-hover;
+        }
+    }
+}
+
+.box-electronics {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin: 3rem 0;
+
+    @media (max-width: 768px) {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+.electronics-text {
+    max-width: 65%;
+
+    @media (max-width: 768px) {
+        max-width: 100%;
+    }
+
+    h1 {
+        font-family: $font-title;
+        font-weight: 700;
+        font-size: 3.75rem;
+        color: $text-color;
+        margin-bottom: 1.5rem;
+        line-height: 125%;
+
+         @media (max-width: 768px) {
+            font-size: 2.5rem;
+        }
+    }
+
+    p {
+        font-family: $font-body;
+        font-weight: 400;
+        font-size: 1.25rem;
+        color: $text-color-light;
+        margin-bottom: 2.5rem;
+    }
+}
+
+.image-electronics {
+    @media (max-width: 768px) {
+        margin-top: 2rem;
+        width: 100%;
+        max-width: 400px;
+    }
+}
+
+.box-button {
+    display: flex;
+    gap: 1.5rem;
+
+    @media (max-width: 425px) {
+        flex-direction: column;
+        width: 100%;
+    }
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem;
+  border-radius: 0.375rem;
+  font-family: $font-title;
+  font-weight: 400;
+  font-size: 1em;
+  cursor: pointer;
+  width: 11.8rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+
+  img {
+    margin-left: 0.5rem;
+  }
+
+    @media (max-width: 425px) {
+       width: 100%;
+    }
+}
+
+.btn--green {
+  @extend .btn;
+    border: none;
+    background-color: $primary-color;
+    color: #fff;
+
+    &:hover {
+      background-color: $color-hover;
+    }
+}
+
+.btn--outline {
+    @extend .btn;
+    border: 2px solid $color-blue;
+    background-color: transparent;
+    color: $color-blue;
+
+    &:hover {
+      background-color: rgba(37, 99, 235, 0.1);
+    }
+}
+
+.btn--small {
+    @media (max-width: 425px) {
+       width: 11.8rem;
+    }
+}
+
+.box-statistics {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 0 -3rem 0; 
+  background-color: $background-color;
+  height: 11.5rem;
+  width: calc(100% + 6rem);
+  padding: 0 3rem;
+
+  @media (max-width: 768px) {
+        flex-wrap: wrap;
+        margin: 0 -1.5rem 0; 
+        width: calc(100% + 3rem);
+        padding: 2rem 1.5rem;
+        height: auto;
+    }
+
+  div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+
+    @media (max-width: 768px) {
+        margin-top: 1rem;
+    }
+
+    h2 {
+      font-family: $font-title;
+      font-weight: 700;
+      font-size: 2.5em;
+      color: $primary-color;
+    }
+
+    p {
+      font-family: $font-body;
+      font-weight: 400;
+      font-size: 1em;
+      color: $text-color-light;
+    }
+  }
+}
+
+.box-how-it-works {
+    margin: 5rem 0;
+    text-align: center;
+}
+
+.title {
+    font-family: $font-title;
+    font-weight: 700;
+    font-size: 2.5em;
+    color: $text-color;
+    margin-bottom: 0.5rem;
+    text-align: center;
+
+    @media (max-width: 768px) {
+        font-size: 2em;
+    }
+}
+
+.description {
+    font-family: $font-body;
+    font-weight: 400;
+    font-size: 1.5em;
+    color: $text-color;
+    margin-bottom: 2rem;
+
+    @media (max-width: 768px) {
+        font-size: 1.25em;
+        width: 100%;
+    }
+}
+
+.all-cards {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 3rem;
+
+    @media (max-width: 768px) {
+        flex-wrap: wrap;
+    }
+}
+
+.card {
+    width: 31rem;
+    height: 30rem;
+    background-color: $background-color;
+    border-radius: 0.5rem;
+    padding: 2rem 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    @media (max-width: 768px) {
+        height: auto;
+        padding: 2rem;
+    }
+}
+
+.title-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    h4 {
+        font-family: $font-title;
+        font-weight: 400;
+        font-size: 1.5em;
+    }
+
+    img {
+        padding: 1rem;
+        border-radius: 50%;
+    }
+}
+
+.title-for-donors {
+    @extend .title-card;
+    color: $primary-color;
+}
+
+.icon-for-donors {
+    @extend .title-card;
+    background-color: #DCFCE7;
+}
+
+.icon-for-buyers {
+    @extend .title-card;
+    background-color: #DBEAFE;
+}
+
+.title-for-buyers {
+    @extend .title-card;
+    color: $color-blue;
+}
+
+.description-card {
+    font-family: $font-body;
+    font-weight: 400;
+    font-size: 1em;
+    margin: 2rem 0 1.3rem 0;
+    color: $text-color-light;
+    text-align: initial;
+}
+
+.steps {
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.box-steps {
+    display: flex;
+    align-items: baseline;
+    margin-top: 10px;
+
+    @media (max-width: 768px) {
+        margin: 0;
+    }
+
+    span {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        width: 2rem;
+        height: 2rem;
+        text-align: center;
+        padding: 10px 0;
+        color: #FFFFFF;
+        font-family: $font-body;
+        font-weight: 700;
+    }
+}
+
+.step-number-green {
+    @extend .box-steps;
+    background-color: $primary-color;
+}
+
+.step-number-blue {
+    @extend .box-steps;
+    background-color: $color-blue;
+}
+
+.box-text {
+    margin-left: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    h5 {
+        font-family: $font-title;
+        font-weight: 700;
+        font-size: 1em;
+        color: $text-color-dark;
+    }
+
+    p {
+        font-family: $font-body;
+        font-weight: 400;
+        font-size: 1em;
+        color: $text-color-light;
+
+        @media (max-width: 768px) {
+            text-align: start;
+        }
+    }
+}
+
+.box-available-products {
+    margin: 0 -3rem 0; 
+    background-color: $background-color;
+    width: calc(100% + 6rem);
+    padding: 5rem 3rem;
+    text-align: center;
+
+    @media (max-width: 768px) {
+        margin: 0 -1.5rem 0; 
+        width: calc(100% + 3rem);
+        padding: 5rem 1.5rem;
+    }
+}
+
+.description--product {
+    @extend .description;
+    color: $text-color-light;
+}
+
+.box-card-products {
+    display: flex;
+    justify-content: center;
+    gap: 6rem;
+    margin-top: 3rem;
+    flex-wrap: wrap;
+}
+
+.card-product {
+    width: 18.4rem;
+    height: 27.5rem;
+    border-radius: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center; 
+    background-color: #FFFFFF;
+    border: 1px solid $primary-color;
+}
+
+.information-product {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding-bottom: 2rem;
+
+    h6 {
+        font-family: $font-body;
+        font-weight: 400;
+        font-size: 1.25em;
+        color: $text-color-dark;
+        margin-top: 1rem;
+    }
+}
+
+.description-item-card {
+     font-family: $font-body;
+        font-weight: 400;
+        font-size: 1em;
+        color: $text-color-light;
+        padding: 0 1.5rem;
+}
+
+.box-real-testimonials {
+    @extend .box-how-it-works;
+}
+
+.description-testimonials {
+    @extend .description;
+    color: $text-color-light;
+}
+
+.box-testimonials {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 3rem;
+
+    @media (max-width: 768px) {
+        flex-wrap: wrap;
+    }
+}
+
+.testimonial-card {
+    width: 21.5rem;
+    height: 18.75rem;
+    border-radius: 0.5rem;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 1px solid #9CA3AF;
+    border-left-width: 3px;
+}
+
+.icon-stars {
+    width: 50%;
+}
+
+.description-testimonial {
+    @extend .description-item-card;
+    text-align: initial;
+    padding: 0;
+}
+
+.name-user {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    div {
+        display: flex;
+        flex-direction: column;
+        text-align: start;
+    }
+
+    h6 {
+        font-family: $font-body;
+        font-weight: 400;
+        font-size: 0.875em;
+        color: $text-color-dark;
+    }
+
+    p {
+        font-family: $font-body;
+        font-weight: 400;
+        font-size: 0.875em;
+        color: #6B7280;
+    }
+}
+
+.icon-gift {
+    padding: 10px;
+    background-color: #DCFCE7;
+    border-radius: 50%;
+}
+
+.icon-heart {
+    padding: 10px;
+    background-color: #DBEAFE;
+    border-radius: 50%;
+}
+
+.last-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 -3rem 0; 
+  background-color: $background-color;
+  width: calc(100% + 6rem);
+  padding: 4rem 3rem;
+
+  @media (max-width: 768px) {
+       margin: 0 -1.5rem 0; 
+        width: calc(100% + 3rem);
+        padding: 4rem 1.5rem;
+  }
+
+  p {
+    width: 60%;
+    text-align: center;
+    margin-top: 1rem;
+
+    @media (max-width: 768px) {
+        font-size: 1.25em;
+        width: 100%;
+    }
+  }
+}
+
+.btn--outline-green {
+    @extend .btn;
+    border: 2px solid $primary-color;
+    background-color: transparent;
+    color: $primary-color;
+
+    &:hover {
+      background-color: rgba(22, 163, 74, 0.1);
+    }
+
+     @media (max-width: 425px) {
+        width: 100%;
+    }
+}
+
+footer {
+    margin: 0 -3rem 0; 
+    background-color: #1F2937;
+    width: calc(100% + 6rem);
+    padding: 3rem 3rem;
+    display: flex;
+    flex-direction: column;   
+
+     @media (max-width: 768px) {
+       margin: 0 -1.5rem 0; 
+        width: calc(100% + 3rem);
+        padding: 1.5rem 1.5rem;
+  }
+}
+
+.footer-separator {
+    display: flex;
+    justify-content: space-between;
+
+    @media (max-width: 768px) {
+        flex-wrap: wrap;
+    }
+
+    @media (max-width: 425px) {
+        flex-direction: column;
+    }
+}
+
+.box-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    h4 {
+        font-family: $font-title;
+        font-weight: 700;
+        font-size: 1.25em;
+        color: #FFFFFF;
+    }
+
+    p {
+        font-family: $font-body;
+        font-weight: 400;
+        font-size: 1em;
+        color: #9CA3AF;
+    }
+
+    a {
+        text-decoration: none;
+        font-family: $font-body;
+        font-weight: 400;
+        font-size: 1em;
+        color: #D1D5DB;
+
+        &:hover {
+            color: #FFFFFF;
+        }
+    }
+
+    @media (max-width: 768px) {
+        &:not(:first-child) {
+            border-top: 1px solid #D1D5DB;
+            margin-top: 1rem;
+            padding-top: 1rem;
+        }  
+        
+        &:first-child {
+           align-items: center;
+           width: 100%;
+        }
+    }
+}
+
+.box-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 15rem;
+}
+
+.box-links {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.box-image-footer {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.text-footer {
+    border-top: 1px solid #4B5563;
+    margin-top: 2rem;
+
+    p {
+        font-family: $font-body;
+        font-weight: 400;
+        font-size: 1em;
+        color: #9CA3AF;
+        text-align: center;
+        margin-top: 2rem;
+    }
+
+}

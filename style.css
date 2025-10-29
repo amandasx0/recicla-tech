@@ -1,0 +1,680 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0 3rem;
+}
+@media (max-width: 768px) {
+  body {
+    margin: 0 1.5rem;
+  }
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #B4AEAE;
+  padding: 1.5rem 0;
+}
+@media (max-width: 768px) {
+  header {
+    flex-wrap: wrap;
+  }
+}
+
+.box-logo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.box-logo h3 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 1.9rem;
+  color: #333333;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+@media (max-width: 768px) {
+  nav {
+    width: 100%;
+    justify-content: space-between;
+    margin-top: 1rem;
+  }
+}
+nav a {
+  text-decoration: none;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+  color: #4B5563;
+}
+@media (max-width: 768px) {
+  nav a {
+    font-size: 0.75rem;
+  }
+}
+nav a:hover {
+  color: #21C05C;
+}
+nav button {
+  padding: 0.5rem 1.2rem;
+  border: none;
+  border-radius: 0.375rem;
+  background-color: #16A34A;
+  color: #FFFFFF;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  cursor: pointer;
+}
+@media (max-width: 768px) {
+  nav button {
+    font-size: 0.75rem;
+  }
+}
+nav button:hover {
+  background-color: #21C05C;
+}
+
+.box-electronics {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin: 3rem 0;
+}
+@media (max-width: 768px) {
+  .box-electronics {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+.electronics-text {
+  max-width: 65%;
+}
+@media (max-width: 768px) {
+  .electronics-text {
+    max-width: 100%;
+  }
+}
+.electronics-text h1 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 3.75rem;
+  color: #1F2937;
+  margin-bottom: 1.5rem;
+  line-height: 125%;
+}
+@media (max-width: 768px) {
+  .electronics-text h1 {
+    font-size: 2.5rem;
+  }
+}
+.electronics-text p {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 1.25rem;
+  color: #4B5563;
+  margin-bottom: 2.5rem;
+}
+
+@media (max-width: 768px) {
+  .image-electronics {
+    margin-top: 2rem;
+    width: 100%;
+    max-width: 400px;
+  }
+}
+
+.box-button {
+  display: flex;
+  gap: 1.5rem;
+}
+@media (max-width: 425px) {
+  .box-button {
+    flex-direction: column;
+    width: 100%;
+  }
+}
+
+.btn, .btn--outline-green, .btn--outline, .btn--green {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem;
+  border-radius: 0.375rem;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  cursor: pointer;
+  width: 11.8rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.btn img, .btn--outline-green img, .btn--outline img, .btn--green img {
+  margin-left: 0.5rem;
+}
+@media (max-width: 425px) {
+  .btn, .btn--outline-green, .btn--outline, .btn--green {
+    width: 100%;
+  }
+}
+
+.btn--green {
+  border: none;
+  background-color: #16A34A;
+  color: #fff;
+}
+.btn--green:hover {
+  background-color: #21C05C;
+}
+
+.btn--outline {
+  border: 2px solid #2563EB;
+  background-color: transparent;
+  color: #2563EB;
+}
+.btn--outline:hover {
+  background-color: rgba(37, 99, 235, 0.1);
+}
+
+@media (max-width: 425px) {
+  .btn--small {
+    width: 11.8rem;
+  }
+}
+
+.box-statistics {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 0 -3rem 0;
+  background-color: #F3F5F8;
+  height: 11.5rem;
+  width: calc(100% + 6rem);
+  padding: 0 3rem;
+}
+@media (max-width: 768px) {
+  .box-statistics {
+    flex-wrap: wrap;
+    margin: 0 -1.5rem 0;
+    width: calc(100% + 3rem);
+    padding: 2rem 1.5rem;
+    height: auto;
+  }
+}
+.box-statistics div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+@media (max-width: 768px) {
+  .box-statistics div {
+    margin-top: 1rem;
+  }
+}
+.box-statistics div h2 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 2.5em;
+  color: #16A34A;
+}
+.box-statistics div p {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  color: #4B5563;
+}
+
+.box-how-it-works, .box-real-testimonials {
+  margin: 5rem 0;
+  text-align: center;
+}
+
+.title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 2.5em;
+  color: #1F2937;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+@media (max-width: 768px) {
+  .title {
+    font-size: 2em;
+  }
+}
+
+.description, .description-testimonials, .description--product {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 1.5em;
+  color: #1F2937;
+  margin-bottom: 2rem;
+}
+@media (max-width: 768px) {
+  .description, .description-testimonials, .description--product {
+    font-size: 1.25em;
+    width: 100%;
+  }
+}
+
+.all-cards {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+@media (max-width: 768px) {
+  .all-cards {
+    flex-wrap: wrap;
+  }
+}
+
+.card {
+  width: 31rem;
+  height: 30rem;
+  background-color: #F3F5F8;
+  border-radius: 0.5rem;
+  padding: 2rem 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+@media (max-width: 768px) {
+  .card {
+    height: auto;
+    padding: 2rem;
+  }
+}
+
+.title-card, .title-for-buyers, .icon-for-buyers, .icon-for-donors, .title-for-donors {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.title-card h4, .title-for-buyers h4, .icon-for-buyers h4, .icon-for-donors h4, .title-for-donors h4 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 1.5em;
+}
+.title-card img, .title-for-buyers img, .icon-for-buyers img, .icon-for-donors img, .title-for-donors img {
+  padding: 1rem;
+  border-radius: 50%;
+}
+
+.title-for-donors {
+  color: #16A34A;
+}
+
+.icon-for-donors {
+  background-color: #DCFCE7;
+}
+
+.icon-for-buyers {
+  background-color: #DBEAFE;
+}
+
+.title-for-buyers {
+  color: #2563EB;
+}
+
+.description-card {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  margin: 2rem 0 1.3rem 0;
+  color: #4B5563;
+  text-align: initial;
+}
+
+.steps {
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.box-steps, .step-number-blue, .step-number-green {
+  display: flex;
+  align-items: baseline;
+  margin-top: 10px;
+}
+@media (max-width: 768px) {
+  .box-steps, .step-number-blue, .step-number-green {
+    margin: 0;
+  }
+}
+.box-steps span, .step-number-blue span, .step-number-green span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  width: 2rem;
+  height: 2rem;
+  text-align: center;
+  padding: 10px 0;
+  color: #FFFFFF;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+}
+
+.step-number-green {
+  background-color: #16A34A;
+}
+
+.step-number-blue {
+  background-color: #2563EB;
+}
+
+.box-text {
+  margin-left: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.box-text h5 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 1em;
+  color: #09090B;
+}
+.box-text p {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  color: #4B5563;
+}
+@media (max-width: 768px) {
+  .box-text p {
+    text-align: start;
+  }
+}
+
+.box-available-products {
+  margin: 0 -3rem 0;
+  background-color: #F3F5F8;
+  width: calc(100% + 6rem);
+  padding: 5rem 3rem;
+  text-align: center;
+}
+@media (max-width: 768px) {
+  .box-available-products {
+    margin: 0 -1.5rem 0;
+    width: calc(100% + 3rem);
+    padding: 5rem 1.5rem;
+  }
+}
+
+.description--product {
+  color: #4B5563;
+}
+
+.box-card-products {
+  display: flex;
+  justify-content: center;
+  gap: 6rem;
+  margin-top: 3rem;
+  flex-wrap: wrap;
+}
+
+.card-product {
+  width: 18.4rem;
+  height: 27.5rem;
+  border-radius: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #FFFFFF;
+  border: 1px solid #16A34A;
+}
+
+.information-product {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 2rem;
+}
+.information-product h6 {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 1.25em;
+  color: #09090B;
+  margin-top: 1rem;
+}
+
+.description-item-card, .description-testimonial {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  color: #4B5563;
+  padding: 0 1.5rem;
+}
+
+.description-testimonials {
+  color: #4B5563;
+}
+
+.box-testimonials {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+@media (max-width: 768px) {
+  .box-testimonials {
+    flex-wrap: wrap;
+  }
+}
+
+.testimonial-card {
+  width: 21.5rem;
+  height: 18.75rem;
+  border-radius: 0.5rem;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid #9CA3AF;
+  border-left-width: 3px;
+}
+
+.icon-stars {
+  width: 50%;
+}
+
+.description-testimonial {
+  text-align: initial;
+  padding: 0;
+}
+
+.name-user {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.name-user div {
+  display: flex;
+  flex-direction: column;
+  text-align: start;
+}
+.name-user h6 {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 0.875em;
+  color: #09090B;
+}
+.name-user p {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 0.875em;
+  color: #6B7280;
+}
+
+.icon-gift {
+  padding: 10px;
+  background-color: #DCFCE7;
+  border-radius: 50%;
+}
+
+.icon-heart {
+  padding: 10px;
+  background-color: #DBEAFE;
+  border-radius: 50%;
+}
+
+.last-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 -3rem 0;
+  background-color: #F3F5F8;
+  width: calc(100% + 6rem);
+  padding: 4rem 3rem;
+}
+@media (max-width: 768px) {
+  .last-box {
+    margin: 0 -1.5rem 0;
+    width: calc(100% + 3rem);
+    padding: 4rem 1.5rem;
+  }
+}
+.last-box p {
+  width: 60%;
+  text-align: center;
+  margin-top: 1rem;
+}
+@media (max-width: 768px) {
+  .last-box p {
+    font-size: 1.25em;
+    width: 100%;
+  }
+}
+
+.btn--outline-green {
+  border: 2px solid #16A34A;
+  background-color: transparent;
+  color: #16A34A;
+}
+.btn--outline-green:hover {
+  background-color: rgba(22, 163, 74, 0.1);
+}
+@media (max-width: 425px) {
+  .btn--outline-green {
+    width: 100%;
+  }
+}
+
+footer {
+  margin: 0 -3rem 0;
+  background-color: #1F2937;
+  width: calc(100% + 6rem);
+  padding: 3rem 3rem;
+  display: flex;
+  flex-direction: column;
+}
+@media (max-width: 768px) {
+  footer {
+    margin: 0 -1.5rem 0;
+    width: calc(100% + 3rem);
+    padding: 1.5rem 1.5rem;
+  }
+}
+
+.footer-separator {
+  display: flex;
+  justify-content: space-between;
+}
+@media (max-width: 768px) {
+  .footer-separator {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 425px) {
+  .footer-separator {
+    flex-direction: column;
+  }
+}
+
+.box-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.box-footer h4 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 1.25em;
+  color: #FFFFFF;
+}
+.box-footer p {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  color: #9CA3AF;
+}
+.box-footer a {
+  text-decoration: none;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  color: #D1D5DB;
+}
+.box-footer a:hover {
+  color: #FFFFFF;
+}
+@media (max-width: 768px) {
+  .box-footer:not(:first-child) {
+    border-top: 1px solid #D1D5DB;
+    margin-top: 1rem;
+    padding-top: 1rem;
+  }
+  .box-footer:first-child {
+    align-items: center;
+    width: 100%;
+  }
+}
+
+.box-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 15rem;
+}
+
+.box-links {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.box-image-footer {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.text-footer {
+  border-top: 1px solid #4B5563;
+  margin-top: 2rem;
+}
+.text-footer p {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  color: #9CA3AF;
+  text-align: center;
+  margin-top: 2rem;
+}/*# sourceMappingURL=style.css.map */
